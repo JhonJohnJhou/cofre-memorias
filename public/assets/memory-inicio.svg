@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">O inicio</title>
+  <desc id="desc">Imagem simbolica para o primeiro encontro.</desc>
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8efe6" />
+      <stop offset="100%" stop-color="#eddac8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g1)" />
+  <ellipse cx="270" cy="170" rx="210" ry="130" fill="#f2deca" opacity="0.9" />
+  <ellipse cx="900" cy="520" rx="250" ry="170" fill="#ddb995" opacity="0.6" />
+  <text x="600" y="326" text-anchor="middle" fill="#5f4a39" font-family="Georgia, serif" font-size="66">
+    O Inicio
+  </text>
+  <text x="600" y="390" text-anchor="middle" fill="#7f6550" font-family="Georgia, serif" font-size="32">
+    Primeiro olhar, nova historia
+  </text>
+</svg>

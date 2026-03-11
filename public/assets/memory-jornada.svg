@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">A jornada</title>
+  <desc id="desc">Imagem simbolica para a fase de parceria e construcao.</desc>
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7efe5" />
+      <stop offset="100%" stop-color="#dcc2aa" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g3)" />
+  <rect x="120" y="140" width="300" height="300" rx="40" fill="#f2dfcd" opacity="0.9" />
+  <rect x="440" y="180" width="300" height="300" rx="40" fill="#e3c3a4" opacity="0.85" />
+  <rect x="760" y="220" width="300" height="300" rx="40" fill="#cfa481" opacity="0.78" />
+  <text x="600" y="590" text-anchor="middle" fill="#5e4836" font-family="Georgia, serif" font-size="58">
+    A Jornada
+  </text>
+</svg>
