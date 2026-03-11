@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosso Tempo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Urbanist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="hero">
+      <div class="hero__copy">
+        <p class="hero__eyebrow">For My Love</p>
+        <h1>We will be together always and forever!</h1>
+        <p class="hero__subtitle">
+          Obrigado por ser minha melhor parte, meu amor. <br>
+          Obrigado por ser minha luz nos dias escuros. <br>
+          Obrigado por ser minha razão diante da insanidade. <br>
+          Obrigado por estar ao meu lado quando eu acreditei estar desamparado. <br>
+          Prometo te fazer feliz daqui até a eternindade. <br>
+          Te amo, te vejo, te cuido. <br>
+          Always and forever. <br>
+        </p>
+      </div>
+
+      <div class="hero__frame" id="hero-frame">
+        <video
+          id="hero-video"
+          class="hero-video"
+          playsinline
+          muted
+          loop
+          autoplay
+          preload="metadata"
+          aria-label="Video romantico de abertura"
+        ></video>
+        <div id="hero-controls" class="hero-controls" aria-label="Controles do video">
+          <button id="hero-play-toggle" class="hero-control-btn" type="button" aria-label="Pausar ou tocar video">
+            Pausar
+          </button>
+          <button id="hero-backward" class="hero-control-btn" type="button" aria-label="Voltar 10 segundos">
+            -10s
+          </button>
+          <button id="hero-forward" class="hero-control-btn" type="button" aria-label="Avancar 10 segundos">
+            +10s
+          </button>
+          <label for="hero-progress" class="sr-only">Progresso do video</label>
+          <input
+            id="hero-progress"
+            class="hero-progress"
+            type="range"
+            min="0"
+            max="100"
+            step="0.1"
+            value="0"
+            aria-label="Progresso do video"
+          />
+          <span id="hero-time" class="hero-time">00:00 / 00:00</span>
+          <button id="hero-mute-toggle" class="hero-control-btn" type="button" aria-label="Ativar ou desativar audio">
+            Ativar audio
+          </button>
+          <label for="hero-volume" class="sr-only">Volume do video</label>
+          <input
+            id="hero-volume"
+            class="hero-volume"
+            type="range"
+            min="0"
+            max="1"
+            step="0.01"
+            value="1"
+            aria-label="Volume do video"
+          />
+        </div>
+        <div class="hero__frame-vignette" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <section class="gallery-shell" aria-labelledby="gallery-title">
+      <div class="section-head">
+        <p class="section-head__eyebrow">Momentos Reais</p>
+        <h2 id="gallery-title">Nossa Timeline</h2>
+      </div>
+      <div id="love-gallery" class="love-gallery" aria-live="polite"></div>
+    </section>
+
+    <main class="timeline-shell" aria-labelledby="timeline-title">
+      <section aria-labelledby="timeline-title">
+        <h2 id="timeline-title" class="sr-only">Memorias em ordem cronologica</h2>
+        <div id="timeline" class="timeline" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <section id="cinema-shell" class="cinema-shell" aria-labelledby="cinema-title">
+      <div class="cinema-shell__copy">
+        <p class="section-head__eyebrow">Capsula de Carinho</p>
+        <h2 id="cinema-title">Uma cena para pausar e sentir</h2>
+        <p>
+          Quando quiser, da play e lembra: a melhor parte da vida sempre foi a gente construindo
+          tudo junto. Falta pouco para nos tornar-mos um só. <br><br>
+          Tendo um péssimo dia, <br/>
+          No meio de uma noite escura,<br/>
+          Pensamentos tenebrosos,<br/>
+          Sentimentos pesados e agonia estabelecida.<br/>
+          <br/>
+          Raiou uma luz no céu, ou talvez no cell.<br/>
+          Como milhares de estrelhas, brilhou em minha noite.<br/>
+          Iluminou meu dia, talvez minha vida.<br/>
+          O que era pesado se tornou leve,<br/>
+          Quem estava triste agora não está mais.<br/>
+          <br/>
+          É, parece engraçado...<br/>
+          Mas minha noite virou ao contrário,<br/>
+          Você me trouxa paz.<br/>
+          Me fez rir no meu dia mais infeliz,<br/>
+          Sua loucura é cativante, <br/>
+          Quero te ter daqui por diante... <br> <br>
+          ¹⁰ Mulher virtuosa quem a achará? O seu valor muito excede ao de rubis.
+          ¹¹ O coração do seu marido está nela confiado; assim ele não necessitará de despojo.
+          ¹² Ela só lhe faz bem, e não mal, todos os dias da sua vida. <br>
+
+          Provérbios 31:10-12 <br> <br>
+
+          Jhonata dos Santos Rodrigues, o homem que encontrou a mulher mais incrível do mundo, e que tem a sorte de ser amado por ela. <br>
+          
+          Talvez eu nunca seja o que você merece neste mundo, mas me esforçarei todos os dias para te fazer feliz dia após dia. <br>
+        </p>
+      </div>
+      <div class="cinema-shell__video-wrap">
+        <video
+          id="cinema-video"
+          class="cinema-video"
+          playsinline
+          controls
+          preload="metadata"
+          aria-label="Video romantico principal"
+        ></video>
+      </div>
+    </section>
+
+    <div id="question-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal__panel">
+        <button id="modal-close" class="modal__close" type="button" aria-label="Fechar pergunta">
+          Fechar
+        </button>
+        <p id="modal-phase" class="modal__phase"></p>
+        <h3 id="modal-title"></h3>
+        <p id="modal-question" class="modal__question"></p>
+        <form id="answer-form" class="answer-form">
+          <label for="answer-input">Sua resposta</label>
+          <input
+            id="answer-input"
+            name="answer"
+            type="text"
+            autocomplete="off"
+            required
+            placeholder="Digite com carinho..."
+          />
+          <button id="answer-submit" type="submit">Desbloquear memoria</button>
+        </form>
+        <p id="modal-feedback" class="modal__feedback" role="status"></p>
+      </div>
+    </div>
+
+    <footer class="footer-note">
+      <p>Feito para nos lembrar que amor tambem é arquitetura: tempo, escolha e cuidado diario. Nós estamos construindo a nossa história de amor.</p>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

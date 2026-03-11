@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">O futuro</title>
+  <desc id="desc">Imagem simbolica para a fase final, sem senha.</desc>
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbf4eb" />
+      <stop offset="100%" stop-color="#e7d1ba" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g4)" />
+  <path d="M140 540c160-120 360-120 520 0s360 120 520 0" fill="none" stroke="#be936d" stroke-width="16" stroke-linecap="round" opacity="0.82" />
+  <path d="M140 480c160-120 360-120 520 0s360 120 520 0" fill="none" stroke="#d3af8f" stroke-width="12" stroke-linecap="round" opacity="0.72" />
+  <text x="600" y="300" text-anchor="middle" fill="#5f4937" font-family="Georgia, serif" font-size="66">
+    O Futuro
+  </text>
+  <text x="600" y="360" text-anchor="middle" fill="#7a614d" font-family="Georgia, serif" font-size="32">
+    Ainda vamos escrever os melhores capitulos
+  </text>
+</svg>

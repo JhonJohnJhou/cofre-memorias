@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">O pedido</title>
+  <desc id="desc">Imagem simbolica para o momento do pedido.</desc>
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f1e8" />
+      <stop offset="100%" stop-color="#e5ceb7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g2)" />
+  <circle cx="250" cy="560" r="210" fill="#d8b18f" opacity="0.45" />
+  <circle cx="980" cy="150" r="180" fill="#f0dcc8" opacity="0.85" />
+  <path d="M560 290c-70-110-240-40-210 95 20 87 132 140 247 240 114-100 226-153 246-240 30-136-140-205-210-95-16 24-22 31-36 49-14-18-20-25-37-49z" fill="#c89468" opacity="0.82" />
+  <text x="600" y="470" text-anchor="middle" fill="#5d4734" font-family="Georgia, serif" font-size="58">
+    O Pedido
+  </text>
+</svg>
